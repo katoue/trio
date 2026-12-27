@@ -2,6 +2,8 @@
 
 A tiny terminal monitor for CPU, RAM and NVIDIA GPU on Linux.
 
+![trio showing CPU, RAM, GPU and VRAM bars with history graphs](screenshot.png)
+
 It shows four bars, each with a history graph, updated every second:
 
 - **CPU**: use across all cores
