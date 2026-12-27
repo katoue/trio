@@ -42,3 +42,7 @@ go install .
 
 - Only the first NVIDIA GPU is shown.
 - AMD and Intel GPUs are not supported.
+
+## License
+
+[MIT](LICENSE)
