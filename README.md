@@ -29,7 +29,8 @@ go build -o trio .
 ./trio
 ```
 
-Press Ctrl+C to quit.
+Press Ctrl+C to quit. The layout adapts to the size of the terminal: a short one hides the graphs,
+and a narrow one hides details such as the temperature.
 
 To install it into `$(go env GOPATH)/bin`:
 
